@@ -1,0 +1,240 @@
+body{
+    background-color: rgb(241, 246, 250);
+    margin: 0;
+}
+
+header
+{
+ background-color: rgb(255, 255, 255);
+ 
+}
+
+.menu
+{
+    display: flex;
+    gap: 10px;
+    margin-left: 70px;
+    margin-bottom: 10px;
+}
+
+.menu3
+{
+    display: flex;
+    gap: 30px;
+    background-color: aqua;
+}
+
+.info
+{
+    background-color: rgb(98, 98, 247);
+    color: white;
+    padding: 15px;
+    padding-top: 3px;
+    margin: 20px auto;
+}
+
+.button1
+{
+    margin: auto 50px auto auto;
+    background-color: rgb(77, 77, 216);
+    border-radius: 15px;
+    color: white;
+    border: none;
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+    height: 90%;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.button1:hover
+{
+    background-color: rgb(116, 116, 224);
+    transition: background 0.3s;
+}
+
+.button2
+{
+    margin: 5px auto 10px auto;
+    background-color: rgb(77, 77, 216);
+    border-radius: 15px;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 25px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.button2:hover
+{
+    background-color: rgb(116, 116, 224);
+    transition: background 0.3s;
+}
+
+.menu3
+{
+    background-color: rgb(218, 237, 255);
+    border:2px;
+    border-style: solid;
+    border-radius: 15px;
+    border-color: rgb(104, 169, 223);
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    color: black;
+}
+
+.clouds12
+{
+    margin: 20px auto;
+    display:flex;
+    padding: 0 20px;
+}
+
+.cloud1
+{
+    max-width: 40%;
+    background-color: aqua;
+    margin: 5px;
+    text-align: center;
+    border-radius: 24px;
+    border-style: solid;
+    border-color: rgb(104, 169, 223);   
+}
+
+.cloud2
+{
+    max-width: 40%;
+    background-color: aqua;
+    margin: 5px;    
+    text-align: center;
+    border-radius: 24px;
+    border-style: solid;
+    border-color: rgb(104, 169, 223);
+    margin-left: auto;
+}
+
+.clouds34
+{
+    margin: 20px auto;
+    display:flex;
+    padding: 0 20px;
+}
+
+.cloud3
+{
+    max-width: 40%;
+    background-color: aqua;
+    margin: 5px;
+    text-align: center;
+    border-radius: 24px;
+    border-style: solid;
+    border-color: rgb(104, 169, 223);   
+}
+
+.cloud4
+{
+    max-width: 40%;
+    background-color: aqua;
+    margin: 5px;    
+    text-align: center;
+    border-radius: 24px;
+    border-style: solid;
+    border-color: rgb(104, 169, 223);
+    margin-left: auto;
+}
+
+.cloud5
+{
+    max-width: 40%;
+    background-color: aqua;
+    margin: 5px auto;
+    text-align: center;
+    border-radius: 24px;
+    border-style: solid;
+    border-color: rgb(104, 169, 223);   
+}
+
+.cloud6
+{
+    max-width: 40%;
+    background-color: aqua;
+    padding-bottom: 20px;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 24px;
+    border-style: solid;
+    border-color: rgb(104, 169, 223);   
+}
+
+footer
+{
+    background-color: rgb(98, 98, 247);
+    color: white;
+    width: 100%;
+}
+
+
+.text
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px 5px 10px;
+}
+.WithLogo
+{
+    display: flex;
+}
+
+.logo{
+    width:40px;
+    height:40px;
+    margin: 10px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.buttons
+{
+    display: flex;
+    gap: 50px;
+    margin: 20px;
+}
+
+
+
+
+@media (max-width: 768px) {
+    
+    .text {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+        margin: 10px 0;
+    }
+
+    .menu3 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .clouds12, .clouds34 {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    
+    .cloud1, .cloud2, .cloud3, .cloud4, .cloud5, .cloud6 {
+        max-width: 100%;
+        margin: 0 0 15px 0;
+    }
+}
